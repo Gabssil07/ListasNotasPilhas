@@ -34,3 +34,4 @@ public class Main {
         JOptionPane.showMessageDialog(null, resultado);
     }
 }
+//trabalho realizado por Gabriela do Carmo Silva e Kaua Longhi Roddrigues
